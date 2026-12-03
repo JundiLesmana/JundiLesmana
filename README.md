@@ -1,6 +1,6 @@
 ## Hi, I'm Jundulloh Rizki Ananda — just call me Jundi.
 
-I am an IoT Engineer and Computer Science student focused on building efficient embedded systems, data pipelines, and AI-integrated applications.
+I am an IoT Engineer and Computer Science student. My work revolves around building efficient embedded systems, AI-integrated applications, and scalable web platforms with a strong emphasis on clean code and solid architecture.
 
 ---
 
@@ -11,13 +11,21 @@ I am an IoT Engineer and Computer Science student focused on building efficient 
 
 ---
 
+## Core Focus
+
+- **Web Architecture:** Designing scalable, maintainable, and well-structured web applications.
+- **Clean Code:** Writing highly readable, efficient, and standardized code following industry best practices.
+- **System Integration:** Bridging IoT hardware, data pipelines, and AI services into cohesive ecosystems.
+
+---
+
 ## Technical Stack
 
-- **Languages:** Python, C++, JavaScript, Typescript, Rust
+- **Languages:** Python, C++, JavaScript, Rust
 - **IoT & Embedded:** ESP32, Arduino, MQTT, I2C, Sensor Integration
 - **Data & Infrastructure:** InfluxDB, Grafana, PostgreSQL, Docker, Ubuntu
 - **AI & APIs:** Groq, Google Gemini, OCR & AI Multi-engine Routing
-- **Web & DevOps:** Next.js, Git, GitHub Actions
+- **Web & DevOps:** Next.js, System Architecture, Clean Code Principles, Git, GitHub Actions
 
 ---
 
@@ -25,20 +33,20 @@ I am an IoT Engineer and Computer Science student focused on building efficient 
 
 ### Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=jundi-lesmana&theme=github-light&hide_border=true&area=true&color=24292e&bg_color=ffffff)
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=jundi-lesmana&bg_color=ffffff&color=24292e&line=24292e&point=24292e&area=true&hide_border=true)](https://github.com/jundi-lesmana)
 
 ### Top Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jundi-lesmana&layout=compact&theme=graywhite&hide_border=true)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jundi-lesmana&layout=compact&theme=default&hide_border=true&langs_count=8)](https://github.com/jundi-lesmana)
 
 ### Overall Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jundi-lesmana&show_icons=true&theme=graywhite&hide_border=true&count_private=true)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jundi-lesmana&show_icons=true&theme=default&hide_border=true&count_private=true)](https://github.com/jundi-lesmana)
 
 ---
 
 ## Contact
 
-- **GitHub:** [jundi-lesmana](https://github.com/jundi-lesmana)
-- **LinkedIn:** [Jundulloh Rizki Ananda](https://www.linkedin.com/in/jundullohrizkiananda/)
-- **Email:** [jundulloh2109@gmail.com](jundulloh2109@gmail.com)
+- **GitHub:** [JundiLesmana](https://github.com/JundiLesmana)
+- **LinkedIn:** [Jundulloh Rizki Ananda](https://linkedin.com/in/jundulloh-rizki-ananda)
+- **Email:** [jundulloh2109@gmail.com](mailto:jundulloh2109@gmail.com)
