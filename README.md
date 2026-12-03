@@ -33,20 +33,24 @@ I am an IoT Engineer and Computer Science student. My work revolves around build
 
 ### Contribution Activity
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=JundiLesmana&bg_color=ffffff&color=24292e&line=24292e&point=24292e&area=true&hide_border=true)](https://github.com/JundiLesmana)
+[![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JundiLesmana&bg_color=ffffff&color=24292e&line=24292e&point=24292e&area=true&hide_border=true)](https://github.com/JundiLesmana)
 
 ### Top Languages
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JundiLesmana&layout=compact&theme=default&hide_border=true&langs_count=8)](https://github.com/JundiLesmana)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=JundiLesmana&layout=compact&theme=default&hide_border=true&langs_count=8)](https://github.com/JundiLesmana)
 
 ### Overall Statistics
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JundiLesmana&show_icons=true&theme=default&hide_border=true&count_private=true)](https://github.com/JundiLesmana)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=JundiLesmana&show_icons=true&theme=default&hide_border=true&count_private=true)](https://github.com/JundiLesmana)
+
+### Contribution Streak
+
+[![Streak Stats](https://github-readme-streak-stats.deno.dev/api?user=JundiLesmana&theme=default&hide_border=true)](https://github.com/JundiLesmana)
 
 ---
 
 ## Contact
 
 - **GitHub:** [JundiLesmana](https://github.com/JundiLesmana)
-- **LinkedIn:** [Jundulloh Rizki Ananda](https://linkedin.com/in/jundulloh-rizki-ananda)
+- **LinkedIn:** [Jundulloh Rizki Ananda](https://www.linkedin.com/in/jundullohrizkiananda/)
 - **Email:** [jundulloh2109@gmail.com](mailto:jundulloh2109@gmail.com)
