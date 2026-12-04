@@ -7,7 +7,7 @@ I am an IoT Engineer and Computer Science student. My work revolves around build
 ## Professional Background
 
 - **IoT Engineer** at FotoYu (2023 - Present)
-- **Computer Science Student** at Pamulang University
+- **Computer Science Student** at Pamulang University (2025 - Present)
 
 ---
 
