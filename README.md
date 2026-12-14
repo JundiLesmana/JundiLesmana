@@ -1,7 +1,4 @@
 <div align="center">
-
-# MY 2026 — GITHUB WRAPPED
-
 <a href="https://git-wrapped.com/2026?u=JundiLesmana">
   <img src="https://git-wrapped.com/api/github/wrapped-card?username=JundiLesmana&amp;theme=0" width="100%" alt="JundiLesmana GitHub Wrapped 2026" />
 </a>
