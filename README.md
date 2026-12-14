@@ -1,15 +1,8 @@
-
 <div align="center">
 
-# Jundulloh Rizi Ananda
+# MY 2026 — GITHUB WRAPPED
 
-<a href="https://gitshine.com/stats/JundiLesmana">
-  <img
-    src="https://gitshine.com/card/JundiLesmana?layout=wrapped&theme=dark"
-    width="100%"
-    alt="JundiLesmana GitHub Wrapped 2026"
-  />
-</a>
+<img src="./github-wrapped.svg" width="100%" alt="JundiLesmana GitHub Wrapped" />
 
 ---
 
@@ -18,16 +11,12 @@
 <a href="https://github.com/JundiLesmana">
   <img src="https://img.shields.io/badge/GitHub-JundiLesmana-0D1117?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
 <a href="https://www.linkedin.com/in/jundullohrizkiananda/">
   <img src="https://img.shields.io/badge/LinkedIn-Jundulloh_Rizki_Ananda-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
-
 <a href="mailto:jundulloh2109@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
-
----
 
 **POWERED BY GITHUB**
 
