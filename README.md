@@ -1,32 +1,52 @@
-### Contribution Activity
 
-[![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JundiLesmana&bg_color=ffffff&color=24292e&line=24292e&point=24292e&area=true&hide_border=true)](https://github.com/JundiLesmana)
+<div align="center">
 
-### Statistics
+# MY 2026 — GITHUB WRAPPED
 
-<table border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td>
-      <a href="https://github.com/JundiLesmana">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=JundiLesmana&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top Languages" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/JundiLesmana">
-        <img src="https://github-stats-extended.vercel.app/api?username=JundiLesmana&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
-      </a>
-    </td>
-  </tr>
-</table>
+**JundiLesmana**
 
-### Contribution Streak
+<img src="https://github-readme-stats.vercel.app/api?username=JundiLesmana&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&icon_color=CCFF33&ring_color=CCFF33&include_all_commits=true" width="49%" />
 
-[![Streak Stats](https://streak-stats.demolab.com/?user=JundiLesmana&theme=default&hide_border=true)](https://github.com/JundiLesmana)
+<img src="https://streak-stats.demolab.com/?user=JundiLesmana&theme=dark&hide_border=true&background=0D1117&ring=CCFF33&fire=FF4DA6&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888" width="49%" />
+
+</div>
 
 ---
 
-## Contact
+<div align="center">
 
-- **GitHub:** [JundiLesmana](https://github.com/JundiLesmana)
-- **LinkedIn:** [Jundulloh Rizki Ananda](https://www.linkedin.com/in/jundullohrizkiananda/)
-- **Email:** [jundulloh2109@gmail.com](mailto:jundulloh2109@gmail.com)
+## LANGUAGES
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JundiLesmana&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&langs_count=8" width="60%" />
+
+## CONTRIBUTION ACTIVITY
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JundiLesmana&bg_color=0D1117&color=CCFF33&line=22C55E&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+## POWER LEVEL
+
+<img src="https://github-profile-trophy.vercel.app/?username=JundiLesmana&theme=matrix&no-frame=true&no-bg=true&column=7" width="100%" />
+
+</div>
+
+---
+
+## CONTACT
+
+<div align="center">
+
+<a href="https://github.com/JundiLesmana">
+  <img src="https://img.shields.io/badge/GitHub-JundiLesmana-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/jundullohrizkiananda/">
+  <img src="https://img.shields.io/badge/LinkedIn-Jundulloh_Rizki_Ananda-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+<a href="mailto:jundulloh2109@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
+
+---
+
+**POWERED BY GITHUB**
+
+</div>
