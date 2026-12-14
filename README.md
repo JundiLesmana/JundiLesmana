@@ -5,8 +5,10 @@
 
 **JundiLesmana**
 
-<img src="https://github-readme-stats.vercel.app/api?username=JundiLesmana&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&icon_color=CCFF33&ring_color=CCFF33&include_all_commits=true" width="49%" />
+<!-- GitHub Statistics -->
+<img src="https://gitshine.com/api?username=JundiLesmana&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&icon_color=CCFF33&ring_color=CCFF33" width="49%" />
 
+<!-- Contribution Streak -->
 <img src="https://streak-stats.demolab.com/?user=JundiLesmana&theme=dark&hide_border=true&background=0D1117&ring=CCFF33&fire=FF4DA6&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888" width="49%" />
 
 </div>
@@ -17,15 +19,15 @@
 
 ## LANGUAGES
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JundiLesmana&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&langs_count=8" width="60%" />
+<img src="https://gitshine.com/api/top-langs/?username=JundiLesmana&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&langs_count=8" width="60%" />
 
 ## CONTRIBUTION ACTIVITY
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JundiLesmana&bg_color=0D1117&color=CCFF33&line=22C55E&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://gitshine.com/graph?username=JundiLesmana&bg_color=0D1117&color=CCFF33&line=22C55E&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 ## POWER LEVEL
 
-<img src="https://github-profile-trophy.vercel.app/?username=JundiLesmana&theme=matrix&no-frame=true&no-bg=true&column=7" width="100%" />
+<img src="https://gitshine.com/trophy?username=JundiLesmana&theme=matrix&no-frame=true&no-bg=true&column=7" width="100%" />
 
 </div>
 
