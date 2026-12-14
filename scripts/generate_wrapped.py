@@ -19,10 +19,11 @@ TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
 YEAR = int(os.environ.get("WRAPPED_YEAR", datetime.now(timezone.utc).year))
 OUTPUT = Path(os.environ.get("OUTPUT_FILE", "github-wrapped.svg"))
 
-if not TOKEN:
-    raise SystemExit("Missing GH_TOKEN. Set it to a GitHub Personal Access Token.")
-
 API = "https://api.github.com/graphql"
+RANKING_URLS = {
+    "Worldwide": "https://committers.top/rank_only/worldwide.json",
+    "Indonesia": "https://committers.top/rank_only/indonesia.json",
+}
 COLORS = {
     "bg": "#080808", "panel": "#101010", "white": "#F7F7F7",
     "muted": "#A1A1AA", "line": "#333333", "lime": "#D2FF35",
@@ -73,6 +74,9 @@ query($login: String!, $from: DateTime!, $to: DateTime!, $cursor: String) {
 """
 
 def gql(from_date: str, to_date: str, cursor=None):
+    if not TOKEN:
+        raise SystemExit("Missing GH_TOKEN. Set it to a GitHub Personal Access Token.")
+
     payload = {
         "query": QUERY,
         "variables": {
@@ -106,6 +110,45 @@ def gql(from_date: str, to_date: str, cursor=None):
     if not user:
         raise SystemExit(f"GitHub user not found or inaccessible: {USERNAME}")
     return user
+
+def parse_rank_data(payload, username):
+    if not isinstance(payload, dict):
+        raise ValueError("Leaderboard data must be a JSON object.")
+
+    users = payload.get("user_public")
+    if not isinstance(users, list) or not users or not all(isinstance(user, str) for user in users):
+        raise ValueError("Leaderboard data is missing a valid user_public list.")
+
+    rank = next(
+        (index for index, user in enumerate(users, start=1) if user.casefold() == username.casefold()),
+        None,
+    )
+    return {"rank": rank, "listed_count": len(users)}
+
+def get_contribution_rankings():
+    rankings = {}
+    for region, url in RANKING_URLS.items():
+        request = urllib.request.Request(
+            url,
+            headers={"User-Agent": "github-wrapped-generator"},
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode(errors="replace")
+            raise SystemExit(f"Leaderboard HTTP {exc.code} for {region}: {detail}") from exc
+        except urllib.error.URLError as exc:
+            raise SystemExit(f"Could not reach the {region} leaderboard: {exc}") from exc
+        except json.JSONDecodeError as exc:
+            raise SystemExit(f"Invalid JSON from the {region} leaderboard: {exc}") from exc
+
+        try:
+            rankings[region] = parse_rank_data(payload, USERNAME)
+        except ValueError as exc:
+            raise SystemExit(f"Invalid {region} leaderboard data: {exc}") from exc
+
+    return rankings
 
 def get_data():
     start = date(YEAR, 1, 1)
@@ -197,6 +240,7 @@ def get_data():
         "language_total": lang_total,
         "repos": len(repos),
         "weeks": weeks,
+        "rankings": get_contribution_rankings(),
     }
 
 def power_level(data):
@@ -224,7 +268,7 @@ def rect(x, y, w, h, fill, rx=18, stroke=None, sw=1):
     return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}"{extra}/>'
 
 def generate_svg(data):
-    W, H = 1000, 1500
+    W, H = 1000, 1540
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
         f'<rect width="{W}" height="{H}" fill="{COLORS["bg"]}"/>',
@@ -323,8 +367,23 @@ def generate_svg(data):
     out.append(rect(40, 1370, 920, 82, "none", 24, COLORS["white"], 2))
     out.append(svg_text(76, 1422, "POWER LEVEL", 23, COLORS["white"], 700))
     out.append(svg_text(920, 1425, power_level(data), 38, COLORS["white"], 800, "end"))
-    out.append(svg_text(48, 1480, f'github.com/{data["login"]}', 15, COLORS["muted"], 500))
-    out.append(svg_text(952, 1480, "POWERED BY GITHUB", 15, COLORS["muted"], 700, "end"))
+    for index, region in enumerate(("Worldwide", "Indonesia")):
+        ranking = data["rankings"][region]
+        result = (
+            f'#{ranking["rank"]} of {ranking["listed_count"]} listed'
+            if ranking["rank"] is not None
+            else f'Not ranked among {ranking["listed_count"]} listed'
+        )
+        out.append(svg_text(
+            48,
+            1480 + index * 20,
+            f'{region.upper()} PUBLIC CONTRIBUTION RANK (LAST 12 MONTHS): {result}',
+            13,
+            COLORS["muted"],
+            500,
+        ))
+    out.append(svg_text(48, 1525, f'github.com/{data["login"]}', 15, COLORS["muted"], 500))
+    out.append(svg_text(952, 1525, "POWERED BY GITHUB", 15, COLORS["muted"], 700, "end"))
     out.append("</svg>")
     return "\n".join(out)
 
@@ -340,6 +399,7 @@ def main():
         "longest_streak": data["longest_streak"],
         "best_month": data["best_month"],
         "best_day": data["best_day"],
+        "rankings": data["rankings"],
     }, indent=2))
 
 if __name__ == "__main__":

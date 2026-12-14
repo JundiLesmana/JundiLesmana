@@ -2,7 +2,20 @@
 
 # MY 2026 — GITHUB WRAPPED
 
-<img src="./github-wrapped.svg" width="100%" alt="JundiLesmana GitHub Wrapped" />
+<a href="https://gitshine.com/stats/JundiLesmana">
+  <img src="https://gitshine.com/card/JundiLesmana?layout=wrapped&theme=dark" width="100%" alt="JundiLesmana GitHub Wrapped 2026" />
+</a>
+
+## CONTRIBUTION RANK
+
+<a href="https://committers.top/worldwide_public.html">
+  <img src="https://user-badge.committers.top/worldwide_public/JundiLesmana.svg" alt="Worldwide public contribution rank" />
+</a>
+<a href="https://committers.top/indonesia_public.html">
+  <img src="https://user-badge.committers.top/indonesia_public/JundiLesmana.svg" alt="Indonesia public contribution rank" />
+</a>
+
+*Rank among listed contributors in the last 12 months. This is not a percentile of all GitHub users.*
 
 ---
 
