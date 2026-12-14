@@ -2,20 +2,11 @@
 
 # MY 2026 — GITHUB WRAPPED
 
-<a href="https://gitshine.com/stats/JundiLesmana">
-  <img src="https://gitshine.com/card/JundiLesmana?layout=wrapped&theme=dark" width="100%" alt="JundiLesmana GitHub Wrapped 2026" />
+<a href="https://git-wrapped.com/2026?u=JundiLesmana">
+  <img src="https://git-wrapped.com/api/github/wrapped-card?username=JundiLesmana&amp;theme=0" width="100%" alt="JundiLesmana GitHub Wrapped 2026" />
 </a>
 
-## CONTRIBUTION RANK
-
-<a href="https://committers.top/worldwide_public.html">
-  <img src="https://user-badge.committers.top/worldwide_public/JundiLesmana.svg" alt="Worldwide public contribution rank" />
-</a>
-<a href="https://committers.top/indonesia_public.html">
-  <img src="https://user-badge.committers.top/indonesia_public/JundiLesmana.svg" alt="Indonesia public contribution rank" />
-</a>
-
-*Rank among listed contributors in the last 12 months. This is not a percentile of all GitHub users.*
+*Top percentage is calculated by GitHub Wrapped, not an official GitHub ranking.*
 
 ---
 
@@ -30,7 +21,5 @@
 <a href="mailto:jundulloh2109@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
-
-**POWERED BY GITHUB**
 
 </div>
