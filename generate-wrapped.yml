@@ -1,0 +1,48 @@
+name: Generate GitHub Wrapped
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Refresh the dashboard daily.
+    - cron: "15 2 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Wrapped SVG
+        env:
+          GITHUB_USERNAME: JundiLesmana
+          GH_TOKEN: ${{ secrets.WRAPPED_TOKEN }}
+          INPUT_YEAR: ${{ github.event.inputs.year }}
+        run: |
+          YEAR="${INPUT_YEAR:-$(date -u +%Y)}"
+          echo "WRAPPED_YEAR=$YEAR" >> "$GITHUB_ENV"
+          export WRAPPED_YEAR="$YEAR"
+          python scripts/generate_wrapped.py
+
+      - name: Update README title and commit SVG
+        run: |
+          sed -i -E \
+            "s/MY [0-9]{4} — GITHUB WRAPPED/MY ${WRAPPED_YEAR} — GITHUB WRAPPED/" \
+            README.md
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add github-wrapped.svg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update GitHub Wrapped ${WRAPPED_YEAR}"
+            git push
+          fi
