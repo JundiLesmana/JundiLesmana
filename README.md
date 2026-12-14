@@ -3,8 +3,6 @@
   <img src="https://git-wrapped.com/api/github/wrapped-card?username=JundiLesmana&amp;theme=0" width="100%" alt="JundiLesmana GitHub Wrapped 2026" />
 </a>
 
-*Top percentage is calculated by GitHub Wrapped, not an official GitHub ranking.*
-
 ---
 
 ## CONTACT
